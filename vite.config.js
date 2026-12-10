@@ -35,7 +35,7 @@ function htmlPerf() {
           if (/lato-400-.*\.woff2$/.test(file) || /montserrat-var-.*\.woff2$/.test(file)) {
             tags.push(preload(file, 'font', 'font/woff2'))
           }
-          if (/jenny-720-.*\.webp$/.test(file)) {
+           if (/jenny-main-720-.*\.webp$/.test(file)) {
             tags.push({
               tag: 'link',
               attrs: { rel: 'preload', as: 'image', href: base + file, fetchpriority: 'high' },

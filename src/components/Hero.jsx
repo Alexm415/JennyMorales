@@ -1,5 +1,4 @@
 import { siteConfig, mailto } from '../siteConfig'
-import PlaceholderBadge from './PlaceholderBadge'
 import { PhoneIcon, MailIcon } from './Icons'
 
 export default function Hero() {
@@ -38,7 +37,6 @@ export default function Hero() {
               fetchpriority="high"
               decoding="async"
             />
-            {headshot.placeholder && <PlaceholderBadge className="photo-badge">Temporary photo</PlaceholderBadge>}
           </div>
         </figure>
       </div>

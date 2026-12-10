@@ -42,8 +42,7 @@ Notes:
 | Placeholder | Where |
 | --- | --- |
 | About bio (Jenny's own words) | `about.bio` |
-| Professional headshot (current one is cropped from her business card and is low resolution) | `headshot`, `src/assets/jenny-*.webp` |
-| Featured listings (address, price, photos, listing-broker details) | `listings` |
+| Two more featured listings (address, price, photos, listing-broker details) | `listings` |
 | Client testimonials (real quotes with written permission) | `testimonials` |
 | Contact form backend (currently opens the visitor's email app) | `form`, `src/components/Contact.jsx` |
 | Social media links (none verified) | not on the page yet |
@@ -51,6 +50,20 @@ Notes:
 | Years of experience, specialties, awards (none verified, none shown) | not on the page |
 | Live URL, canonical link, absolute `og:image` URL | `index.html` |
 | Brokerage approval of the advertising and exact display name | n/a |
+
+## Main photo
+
+Alexander's chosen main portfolio photo. It is cropped to head and shoulders, above the table (no plate, glasses, bottle or can). The background, including the person seated behind her and the arm with a phone, was removed with a segmentation model (rembg, birefnet-portrait) and replaced by a soft charcoal gradient. Only a light white-balance and exposure correction was applied; no face retouching. Files: `src/assets/jenny-main-480.webp`, `src/assets/jenny-main-720.webp` (4:5). The `og.jpg` share image uses the same photo.
+
+## Featured listing and video tour
+
+The first Featured Listing card is **3565 Preta Way, Rancho Cordova, CA 95742**, $605,990, 3 bd / 2.5 ba, "New construction (Lennar), 2026", status "Active listing".
+
+- Address, price, beds and baths were read from the printed flyer shown in Jenny's listing video (about 0:10–0:11).
+- Web check, December 10, 2026: Coldwell Banker (https://www.coldwellbankerhomes.com/ca/rancho-cordova/3565-preta-way/pid_75001272/) and Century 21 show 3565 Preta Way as Active at $605,990, 3 bd, 2.5 ba, built 2026, with the same description text as the flyer. No listing was found for "3905 Prieta Way".
+- "Lennar" as the builder comes from Jenny's voiceover in the video; it was not checked on the flyer.
+- The mortgage-lender details on the flyer are not shown.
+- Video: `public/video/3565-preta-way-tour.mp4`, H.264/AAC, vertical 540x960 (the source resolution), faststart, about 7.2 MB, `preload="none"`. It opens in a portrait modal with controls when the visitor clicks play; no autoplay. Poster frame from about 0:05 (kitchen). The flyer's exterior photo is too soft to use.
 
 ## Branding and compliance
 

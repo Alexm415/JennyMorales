@@ -14,8 +14,9 @@
 //   DRE   https://www2.dre.ca.gov/PublicASP/pplinfo.asp?License_id=02227207
 // =============================================================================
 
-import headshot480 from './assets/jenny-480.webp'
-import headshot720 from './assets/jenny-720.webp'
+import headshot480 from './assets/jenny-main-480.webp'
+import headshot720 from './assets/jenny-main-720.webp'
+import listingPoster from './assets/listing-poster.webp'
 
 export const siteConfig = {
   person: {
@@ -56,10 +57,11 @@ export const siteConfig = {
   // Legal line. Plain text only: no Equal Housing or REALTOR®/MLS logo images.
   equalHousing: 'Equal Housing Opportunity',
 
-  // Headshot. Cropped from the photo on her business card.
+  // Main photo. Alexander’s chosen main portfolio photo (birthday dinner shot),
+  // cropped to head and shoulders. Background removed with a segmentation model
+  // and replaced by a soft charcoal gradient; light white-balance and exposure
+  // correction only. No face retouching.
   headshot: {
-    placeholder: true,
-    note: 'Temporary photo taken from her business card. Replace with a professional headshot.',
     alt: 'Portrait of Jenny Morales',
     src480: headshot480,
     src720: headshot720,
@@ -128,12 +130,33 @@ export const siteConfig = {
     moreNote: 'Additional cities and neighborhoods to be confirmed with Jenny.',
   },
 
-  // PLACEHOLDER cards only. No addresses, prices or photos are invented.
+  // First card: 3565 Preta Way. Address, price, beds and baths read from the
+  // printed flyer shown in Jenny’s listing video (about 0:10–0:11). Web check
+  // (Coldwell Banker, Century 21, Dec 2026): Active, $605,990, 3 bd, 2.5 ba.
+  // The other cards are PLACEHOLDERS. No addresses, prices or photos are invented.
   listings: {
-    placeholder: true,
     intro:
-      'Listing cards below are layout placeholders. Real listings, with address, price, photos and listing-broker details, will replace them.',
-    cards: [{ id: 'l1' }, { id: 'l2' }, { id: 'l3' }],
+      'Watch the video tour of 3565 Preta Way. The other cards are layout placeholders until more listings are added.',
+    featured: {
+      status: 'Active listing',
+      address: '3565 Preta Way',
+      city: 'Rancho Cordova, CA 95742',
+      price: '$605,990',
+      priceNote: 'List price as of Dec 2026',
+      specs: ['3 bd', '2.5 ba'],
+      detail: 'New construction (Lennar), 2026',
+      listedBy: 'Listed by Jenny Morales',
+      video: {
+        // In public/, so it is served as-is (not bundled). BASE_URL keeps the
+        // GitHub Pages project path.
+        src: `${import.meta.env.BASE_URL}video/3565-preta-way-tour.mp4`,
+        poster: listingPoster,
+        width: 540,
+        height: 960,
+        label: 'Video tour of 3565 Preta Way, Rancho Cordova, with narration by Jenny Morales',
+      },
+    },
+    placeholderCards: [{ id: 'l2' }, { id: 'l3' }],
   },
 
   // PLACEHOLDER cards only. No quotes are invented.
@@ -156,8 +179,7 @@ export const siteConfig = {
   // Everything Alexander still needs to supply. Mirrored in the README.
   placeholders: [
     'About bio (Jenny’s own words)',
-    'Professional headshot (current photo is cropped from her business card)',
-    'Featured listings (address, price, photos, listing-broker details)',
+    'Two more featured listings (address, price, photos, listing-broker details)',
     'Client testimonials (real quotes with written permission)',
     'Contact form backend (currently opens the visitor’s email app)',
     'Social media links (none verified yet)',
