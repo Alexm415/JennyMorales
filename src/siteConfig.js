@@ -14,8 +14,8 @@
 //   DRE   https://www2.dre.ca.gov/PublicASP/pplinfo.asp?License_id=02227207
 // =============================================================================
 
-import headshot480 from './assets/jenny-main-480.webp'
-import headshot720 from './assets/jenny-main-720.webp'
+import headshot480 from './assets/jenny-480.webp'
+import headshot720 from './assets/jenny-720.webp'
 import listingPoster from './assets/listing-poster.webp'
 
 export const siteConfig = {
@@ -57,10 +57,11 @@ export const siteConfig = {
   // Legal line. Plain text only: no Equal Housing or REALTOR®/MLS logo images.
   equalHousing: 'Equal Housing Opportunity',
 
-  // Main photo. Alexander’s chosen main portfolio photo (birthday dinner shot),
-  // cropped to head and shoulders. Background removed with a segmentation model
-  // and replaced by a soft charcoal gradient; light white-balance and exposure
-  // correction only. No face retouching.
+  // Main photo: the portrait from her business card, restored at Alexander’s
+  // request on Dec 15, 2026. These are the exact files from the first build
+  // (src/assets/jenny-480.webp, jenny-720.webp), unchanged. The birthday-dinner
+  // photo (jenny-main-480.webp, jenny-main-720.webp) is kept in the repo in case
+  // it is needed again.
   headshot: {
     alt: 'Portrait of Jenny Morales',
     src480: headshot480,
