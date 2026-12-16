@@ -53,7 +53,7 @@ Notes:
 
 ## Main photo
 
-Alexander's chosen main portfolio photo. It is cropped to head and shoulders, above the table (no plate, glasses, bottle or can). The background, including the person seated behind her and the arm with a phone, was removed with a segmentation model (rembg, birefnet-portrait) and replaced by a soft charcoal gradient. Only a light white-balance and exposure correction was applied; no face retouching. Files: `src/assets/jenny-main-480.webp`, `src/assets/jenny-main-720.webp` (4:5). The `og.jpg` share image uses the same photo.
+The portrait from Jenny's business card, restored at Alexander's request on December 15, 2026. Files: `src/assets/jenny-480.webp`, `src/assets/jenny-720.webp` (4:5, 480x600 and 720x900). These are the exact files from the first build, restored unchanged from git history; the card portrait is low resolution. The `og.jpg` share image is likewise the original share image from the first build, which shows the card portrait. The previous main photo (Alexander's birthday-dinner shot) is kept in the repo at `src/assets/jenny-main-480.webp` and `src/assets/jenny-main-720.webp` but is not used on the site.
 
 ## Featured listing and video tour
 
